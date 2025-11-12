@@ -1,14 +1,121 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sachin Priyadarshi | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+    <div class="container">
+        <header>
+            <h1>Sachin Priyadarshi</h1>
+            <p>(+91) 8448030650 | <a href="mailto:sachinpriyadarshi03@gmail.com">sachinpriyadarshi03@gmail.com</a> | Bengaluru</p>
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/sachin-priyadarshi-a2ba2213b/" target="_blank"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </header>
+
+        <section id="professional-summary">
+            <h2>PROFESSIONAL SUMMARY</h2>
+            <p>Software Engineer with 5+ years of experience in backend development, cloud-based solutions, and automation. Proficient in Java, Python, Spring Boot, and AWS, with expertise in building scalable microservices, optimizing workflows, and enhancing system performance. Seeking opportunities to leverage technical and leadership skills in product innovation.</p>
+        </section>
+
+        <section id="technical-skills">
+            <h2>TECHNICAL SKILLS</h2>
+            <ul>
+                <li><strong>Programming Languages:</strong> Java, Python, JavaScript</li>
+                <li><strong>Data Structures & Algorithms (DSA):</strong> Proficient in problem-solving and algorithmic thinking</li>
+                <li><strong>Frameworks:</strong> Spring Boot</li>
+                <li><strong>Backend Development:</strong> REST APIs</li>
+                <li><strong>Databases:</strong> MySQL, Cassandra, Amazon Redshift, Redis</li>
+                <li><strong>Cloud & Infrastructure:</strong> AWS (S3, SQS, EC2, EKS, Glacier, Lambda, API Gateway, SNS)</li>
+                <li><strong>CI/CD & Containerization:</strong> Jenkins, Docker, Kubernetes</li>
+                <li><strong>Build & Dependency Management:</strong> Maven</li>
+                <li><strong>Testing & Code Quality:</strong> JUnit, Mockito, Lombok, Spring Security</li>
+                <li><strong>Architectural Design:</strong> High-Level Design (HLD), Low-Level Design (LLD)</li>
+                <li><strong>Software Design Principles:</strong> OOP (Object-Oriented Programming), Microservices</li>
+                <li><strong>Developer Tools:</strong> IntelliJ IDEA, DBeaver, Postman, JIRA, Figma, G Suite</li>
+                <li><strong>Analytics and Reporting Tools:</strong> Looker</li>
+                <li><strong>Version Control:</strong> Git, GitHub</li>
+                <li><strong>Operating Systems (OS):</strong> Linux, macOS</li>
+            </ul>
+        </section>
+
+        <section id="professional-experience">
+            <h2>PROFESSIONAL EXPERIENCE</h2>
+            <div class="job">
+                <h3>Software Engineer | May 2022 - Present</h3>
+                <p><strong>Bidgely Technologies Pvt Ltd | Bengaluru</strong></p>
+                <ul>
+                    <li>Built and maintained AWS Lambda-based file segregation services triggered by S3 events, improving pipeline output management by 40%.</li>
+                    <li>Led the enhancement of Launchpad, an in-house product to allow configuration and deployment of diverse utility products, reducing deployment time by 20%.</li>
+                    <li>Managed a team of 3 developers, fostering collaboration to innovate and streamline workflows for email and paper report services.</li>
+                    <li>Implemented SAML-based SSO using OneLogin for multiple Bidgely customers.</li>
+                    <li>Actively contributed to UI customization of major internal products to improve client experience.</li>
+                    <li>Developed RESTful APIs for web-based applications, resulting in a 25% improvement in system integration and user response times.</li>
+                    <li>Integrated Kafka for NISC, delivering notification JSONs for email generation; configured AWS API Gateway with OAuth 2.0 authentication and Swagger documentation.</li>
+                    <li>Enhanced email service capabilities using Velocity templates and SparkPost, leading to a 30% boost in email delivery efficiency.</li>
+                    <li>Automated the service deployment process in lower environments, reducing manual effort by 40%.</li>
+                    <li>Integrated Redis for caching, improving application responsiveness and reducing load times by 40%.</li>
+                    <li>Proactively resolved production and post-launch issues, ensuring high system stability, uptime, and performance optimization.</li>
+                    <li>Authored multiple scripts and conducted detailed data analysis for a customer base of 500K+, driving data-driven insights.</li>
+                    <li><strong>Technologies Used:</strong> Java, Python, AWS, Spring Boot, Redis, Cassandra, MySQL</li>
+                </ul>
+            </div>
+            <div class="job">
+                <h3>Associate Consultant | July 2019 - Apr 2022</h3>
+                <p><strong>Capgemini | Pune</strong></p>
+                <ul>
+                    <li>Developed Python scripts to automate XML-based template generation and deployment in OpenText Exstream, improving efficiency in customer communications by 30%.</li>
+                    <li>Automated error handling in JCL (CDUP & FVQ testing) using Python, reducing manual testing time and enhancing QA reliability by 20%.</li>
+                    <li>Wrote dynamic business rules and formula logic to drive personalized document creation for collections and recoveries workflows.</li>
+                    <li>Managed and queried DB2 databases for storing customer data, templates, and print requests; automated reporting using Python.</li>
+                    <li>Collaborated on backend enhancements using Core Java and contributed to full testing and deployment cycles across environments.</li>
+                    <li><strong>Technologies Used:</strong> Python, OpenText Exstream, XML, Core Java, DB2, Mainframe (JCL), BMM</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>PROJECTS</h2>
+            <div class="project">
+                <h3>Post Office Agent App</h3>
+                <p><strong>Personal</strong></p>
+                <p>Designed and built a comprehensive user management application from scratch, utilizing React for a dynamic front-end and Firebase for back-end services. Implemented key features such as secure authentication, role-based permissions, and an intuitive, modern interface, showcasing the ability to single-handedly deliver a complete web solution.</p>
+            </div>
+            <div class="project">
+                <h3>Rate Automation Tool</h3>
+                <p><strong>Bidgely</strong></p>
+                <ul>
+                    <li>Engineered the backend logic and integrated GenAI for prompt-based data extraction.</li>
+                    <li>Designed the UI for result visualization and export functionality.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="education">
+            <h2>EDUCATION</h2>
+            <p><strong>Bachelor of Technology | 2015-2019</strong></p>
+            <p>Ganeshi Lal Bajaj Institute of Technology & Management | Greater Noida, Uttar Pradesh</p>
+        </section>
+
+        <section id="certifications">
+            <h2>CERTIFICATIONS</h2>
+            <p>Oracle Certified Associate (OCA), JAVA SE8 Programmer</p>
+        </section>
+
+        <section id="achievements">
+            <h2>ACHIEVEMENTS</h2>
+            <ul>
+                <li>Presented and published a paper titled “INTELLIGENT TRAFFIC CONTROL SYSTEM (ITCS)” at the IEEE International Conference on "Sustainable Energy, Electronics & Computing Systems (SEEMS-2018)”.</li>
+                <li>Won multiple Spot Awards for exceptional contributions at Bidgely.</li>
+                <li>Secured 2nd Prize in the Divisional Innovation Exhibition organized by RSTC, Ghaziabad</li>
+            </ul>
+        </section>
+    </div>
+    <script src="main.js"></script>
 </body>
+<div id="progress-bar"></div>
 </html>

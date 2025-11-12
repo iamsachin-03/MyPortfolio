@@ -1,1 +1,173 @@
-/* Add styles here */
+@import url('https://fonts.googleapis.com/css2?family=Special+Elite&family=Courier+Prime&display=swap');
+
+body {
+    font-family: 'Special Elite', 'Courier Prime', monospace;
+    background-color: #f4ecd8;
+    color: #5a4f42;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAMAAAAp4XiGAAAAA1BMVEX///+nxBvIAAAAIElEQVRIx2NgYGBgYAZiYAhgYGA2E8QAFsNJuNlA2EwARswAKR3V23sAAAAASUVORK5CYII=');
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: repeat;
+    background-size: cover;
+    filter: sepia(20%) contrast(95%);
+}
+
+/* Progress bar at top */
+#progress-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #8b6f47, #d4a373);
+    width: 0;
+    z-index: 1000;
+    transition: width 0.25s ease-out;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    border-bottom: 2px solid #5a4f42;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    animation: fadeDown 1.5s ease-out;
+}
+
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-40px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+h1 {
+    color: #5a4f42;
+    overflow: hidden; 
+    border-right: .15em solid #5a4f42; 
+    white-space: nowrap; 
+    margin: 0 auto; 
+    letter-spacing: .15em; 
+    animation: typing 3.5s steps(40, end), blink-caret .75s step-end infinite;
+}
+
+/* typing effect */
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+/* cursor blink */
+@keyframes blink-caret {
+  from, to { border-color: transparent }
+  50% { border-color: #5a4f42; }
+}
+
+h2 {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+h2::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 3px;
+    background: #8b6f47;
+    left: 0;
+    bottom: -5px;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.4s ease-out;
+}
+
+h2:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+a {
+    color: #5a4f42;
+    text-decoration: none;
+    position: relative;
+}
+
+a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    display: block;
+    margin-top: 5px;
+    right: 0;
+    background: #8b6f47;
+    transition: width 0.3s ease, right 0.3s ease;
+}
+
+a:hover::after {
+    width: 100%;
+    right: 0;
+}
+
+section {
+    margin-bottom: 20px;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+.job, .project {
+    background: #fdfdfd;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: transform 0.4s ease-in-out, box-shadow 0.4s ease-in-out;
+}
+
+.job:hover, .project:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 15px 40px rgba(139,111,71,0.4);
+}
+
+.social-icons {
+    margin-top: 10px;
+}
+
+.social-icons a {
+    font-size: 1.5em;
+    margin: 0 8px;
+    transition: transform 0.4s ease, color 0.4s ease;
+    display: inline-block;
+    animation: float 3s ease-in-out infinite;
+}
+
+.social-icons a:hover {
+    transform: scale(1.3) rotate(5deg);
+    color: #8b6f47;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+}
